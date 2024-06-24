@@ -4,13 +4,13 @@ Kubernetes Architecture Image:
 
 There are two nodes. They are **Master Node/Control Plane** and **Worker Node/Data Plane**. There can be more than one worker node in Kubernetes cluster.
 
-## **Components in Worker Node are:**
+**Components in Worker Node are:**
 
-## **1) Container Runtime.**
+**1) Container Runtime.**
 
-## **2) Kubelet.**
+**2) Kubelet.**
 
-## **3) Kube-proxy.**
+**3) Kube-proxy.**
 
 
 **POD**: Pod is the smallest unit in the Kubernetes cluster.
