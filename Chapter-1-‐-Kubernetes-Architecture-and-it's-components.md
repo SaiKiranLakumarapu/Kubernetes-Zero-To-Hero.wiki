@@ -1,6 +1,6 @@
-_**### Kubernetes Architecture Image:**_
+ **Kubernetes Architecture Image:**                         
 ![Kubernetes-architecture](https://github.com/SaiKiranLakumarapu/Kubernetes-Zero-To-Hero/assets/51695055/11fadb79-b1e9-4b10-9c1a-9c5bdb0c9c41)
-
+           
 
 There are two nodes. They are **Master Node/Control Plane** and **Worker Node/Data Plane**. There can be more than one worker node in Kubernetes cluster.
 
