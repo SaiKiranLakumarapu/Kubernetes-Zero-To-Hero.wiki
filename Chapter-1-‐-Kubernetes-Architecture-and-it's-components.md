@@ -4,9 +4,13 @@ Kubernetes Architecture Image:
 There are two nodes. They are Master Node/Control Plane and Worker Node/Data Plane. There can be more than one worker node in kubernetes cluster.
 
 **Components in Worker Node are:**
+
 **1) Container Runtime.**
+
 **2) Kubelet.**
+
 **3) Kube-proxy.**
+
 
 **POD**: Pod is the smallest unit in the Kubernetes cluster.
 
@@ -21,10 +25,15 @@ There are two nodes. They are Master Node/Control Plane and Worker Node/Data Pla
 
 **Components in Master Node:**
 **1) API Server.**
+
 **2) Scheduler.**
+
 **3) etcd.**
+
 **4) Controller Manager.**
+
 **5) Cloud Controller Manager.**
+
 
 **1) API Server:** This exposes the Kubernetes to the external world. It takes the request from the external world. If suppose a user needs to create a pod, then he needs to contact API Server which in turn checks and decides which nide is free and on which node should the pod be created. This API Server just decides where the pod needs to be created and action is taken by another component that is available in Master Node.
 
