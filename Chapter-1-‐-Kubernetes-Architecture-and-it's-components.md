@@ -26,6 +26,7 @@ _**Worker Node has all components to run a pod/applications, then why Master Nod
 _**Reason:**_ For any enterprise tools, like to decide in which node the pod should be created, etc.. some other enterprise level activities.
 
 **Components in Master Node:**
+
 **1) API Server.**
 
 **2) Scheduler.**
