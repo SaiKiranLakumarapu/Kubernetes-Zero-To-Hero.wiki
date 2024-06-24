@@ -1,4 +1,4 @@
-Kubernetes Architecture Image:
+_**### Kubernetes Architecture Image:**_
 ![Kubernetes-architecture](https://github.com/SaiKiranLakumarapu/Kubernetes-Zero-To-Hero/assets/51695055/11fadb79-b1e9-4b10-9c1a-9c5bdb0c9c41)
 
 
