@@ -2,6 +2,7 @@ Kubernetes Architecture Image:
 ![Kubernetes-architecture](https://github.com/SaiKiranLakumarapu/Kubernetes-Zero-To-Hero/assets/51695055/b2455567-fa6a-4db7-b7fb-63573dce26a6)
 
 There are two nodes. They are Master Node/Control Plane and Worker Node/Data Plane. There can be more than one worker node in kubernetes cluster.
+
 **Components in Worker Node are:**
 **1) Container Runtime.**
 **2) Kubelet.**
